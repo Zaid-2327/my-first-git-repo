@@ -1,4 +1,1 @@
 Git practice notes
-- git init creates a repo
-- git add stages files
-- git commit saves a snapshot
